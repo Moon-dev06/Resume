@@ -1,0 +1,173 @@
+body {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+
+    background-color: #25292d;
+    padding-top: 56px;
+}
+
+.parent {
+    display: grid;
+    grid-template-columns: repeat(6, 1fr);
+    grid-template-rows: repeat(13, 1fr);
+    gap: 10px;
+    row-gap: 45px;
+}
+    
+.header {
+    grid-column: span 6 / span 6;
+    grid-row: span 3 / span 3;
+    background-color: rgba(240, 240, 240, 0.968);
+    border-bottom-left-radius: 40px;
+    border-bottom-right-radius: 40px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    box-shadow: 0 8px 8px rgba(98, 98, 98, 0.788); 
+}
+
+.circular{
+    width: 220px;
+    border-radius: 50%;
+}
+
+.headName {
+    padding-left: 30px;
+    margin-top: auto;
+    margin-bottom: auto;
+}
+.profile-photo {
+    padding: 20px;
+}
+
+.AboutMe {
+    grid-column: span 3 / span 3;
+    grid-row: span 4 / span 4;
+    grid-row-start: 4;
+
+    margin-left: 10px;
+    border-radius: 50px;
+
+    padding: 35px;
+    display: flex;
+    justify-content: center;
+}
+.me {
+    display: flex;
+    justify-content: left;
+    align-items: center;
+}
+
+.Guidelines {
+    grid-column: span 3 / span 3;
+    grid-row: span 2 / span 2;
+    grid-column-start: 4;
+    grid-row-start: 4;
+    
+    margin-right: 15px;
+    margin-left: 35px;
+    padding: 20px;
+
+    border-style: none none double;
+    border-width: 5px;
+    color: rgba(255, 255, 255, 0.707);
+}
+.size {
+    margin-top: 16px;
+}
+
+.div12 {
+    grid-column: span 3 / span 3;
+    grid-row: span 3 / span 3;
+    grid-column-start: 4;
+    grid-row-start: 6;
+
+    margin-right: 15px;
+    margin-left: 35px;
+}
+.Skills {
+    font-size: x-large;
+    margin-left: 10px;
+}
+.Education {
+    font-size: x-large;
+    margin-left: 10px;
+}
+
+.learn {
+    grid-column: span 6 / span 6;
+    grid-row: span 2 / span 2;
+    grid-column-start: 1;
+    grid-row-start: 9;
+
+    margin-left: 25px;
+    margin-right: 25px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    border-style: groove none none;
+    border-width: 3px;
+    color: rgba(255, 255, 255, 0.707);
+}
+.padd {
+    padding: 20px;
+}
+
+.fontcolor {
+    color: rgb(255, 255, 255);
+}
+
+.grid-table {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr 1fr; 
+    gap: 3px;
+    
+    width: 90%;
+    border: 1px solid #ccc;
+    margin: 20px auto;
+}
+
+.grid-cell {
+    padding: 10px;
+    background-color: #f9f9f9;
+}
+
+.contact {
+    grid-column: span 6 / span 6;
+    grid-row: span 3 / span 3;
+    grid-column-start: 1;
+    grid-row-start: 11;
+    background-color: #373a3d;
+
+    margin-top: 85px;
+    padding: 20px;
+}    
+.contact-info {
+    display: flex;
+    margin-top: 65px;
+}  
+.github ,.linkin, .discord {
+    width: 35px;
+    height: 35px;
+    vertical-align: middle;
+    border-radius: 50%;
+}
+
+.epa {
+    margin-left: 55px;
+    color: rgba(255, 255, 255, 0.419);
+}
+.fontcolor2 {
+    color: rgba(255, 255, 255, 0.419);
+}
+
+.favicon {
+    width: 50px;
+    height: 50px;
+    vertical-align: middle;
+    border-radius: 50%;
+}
